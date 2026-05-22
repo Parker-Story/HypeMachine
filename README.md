@@ -2,8 +2,6 @@
 
 A Chrome extension that pops up every 15 minutes with a photo and an encouraging message. Built for someone grinding through pharmacy school who deserves a reminder that people are cheering for them.
 
-![A small card appears in the top-right corner of the browser with a photo and a message]
-
 ---
 
 ## What it does
@@ -50,8 +48,8 @@ cp data.example.js data.js
 
 Then open `data.js` and customize:
 
-- **MESSAGES** — add as many encouraging messages as you want, one per line
-- **PHOTOS** — list the filenames of the photos you added, matching the exact filename and extension
+- **MESSAGES** - add as many encouraging messages as you want, one per line
+- **PHOTOS** - list the filenames of the photos you added, matching the exact filename and extension
 
 ```js
 const MESSAGES = [
@@ -67,7 +65,7 @@ const PHOTOS = [
 ];
 ```
 
-> `data.js` and the `images/` folder are gitignored — your personal content stays local and will never be committed.
+> `data.js` and the `images/` folder are gitignored. Your personal content stays local and will never be committed.
 
 ### 4. Load the extension in Chrome
 
@@ -104,4 +102,4 @@ After any change, go to `chrome://extensions` and click the **refresh icon** on 
 2. Add your `images/` folder and `data.js` (these aren't in the repo)
 3. Load it unpacked in Chrome the same way as above
 
-Chrome may occasionally show a banner saying *"You're using an extension in developer mode"* — that's normal for unpublished extensions and can be dismissed.
+Chrome may occasionally show a banner saying *"You're using an extension in developer mode"*. That's normal for unpublished extensions and can be dismissed.
